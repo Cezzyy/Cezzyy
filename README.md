@@ -131,6 +131,6 @@ class Cornflakesxz {
 
 ![Wave](https://raw.githubusercontent.com/mayhemantt/mayhemantt/Update/svg/Bottom.svg)
 
-**Thanks for stopping by! Feel free to explore my repos and reach out anytime 🚀**
+**Thanks for stopping by! Feel free to explore my repos and reach out anytime! 🚀**
 
 </div>
