@@ -47,7 +47,7 @@ class Cornflakesxz {
 | 🏷️ **[Technical Assets Management System](https://github.com/Technical-Assets-Management-CS31A)** | Capstone (team of 5): RFID-based asset tracking with an admin PWA, a mobile app for teachers, and ESP32 IoT check-in stations. I handle mobile dev, PM & QA. | Flutter · React · TypeScript · ASP.NET Core · PostgreSQL · ESP32 |
 | 🌉 **[DigiBridge](https://digibridge-web.pages.dev)** | Research-backed web app for assessing students' digital literacy and promoting digital inclusion. I lead the group and built the system end to end. | Vue · Hono · Drizzle · Supabase · Turborepo |
 | 🌴 **[Bisayas](https://bisayas.com)** | <!-- TODO: one-line description --> Full-stack web project, deployed on Cloudflare. | React · Hono · Supabase · Turborepo · pnpm |
-| ⚡ **[Pokédex](https://github.com/ChristianAlicaba2002/pokedex)** | Team mobile app for browsing Pokémon, built for a CS class project. | Expo · React Native · TypeScript |
+| 🏍️ **[MotoTrack](https://github.com/ChristianAlicaba2002/mototrack-wiki)** | Android app for motorcycle owners in the Philippines: track bikes and mileage, log services, store OR/CR and insurance, browse spec sheets, and ask an AI mechanic, with reminders before anything is due. | Expo · React Native · TypeScript · Firebase |
 | 📝 **[ACLC Quiz App](https://github.com/Cezzyy/Online-Quiz-Mobile)** | Software Engineering course project: an online quiz app for ACLC students and teachers, with timed quizzes, biometric login, results analytics and deadline notifications. | Flutter · Dart · Supabase · Riverpod |
 
 ---
