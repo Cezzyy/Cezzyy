@@ -4,7 +4,7 @@
 
 ### 🎓 Computer Science Student &nbsp;|&nbsp; 📱 Aspiring Mobile Developer
 
-*Learning, building, and growing one commit at a time*
+*Learning, building, and growing one commit at a time.*
 
 📍 Cebu, Philippines 🇵🇭 &nbsp;•&nbsp; 🌐 [cez-portfolio.pages.dev](https://cez-portfolio.pages.dev/) &nbsp;•&nbsp; 💡 Open to internships, freelance & collabs
 
